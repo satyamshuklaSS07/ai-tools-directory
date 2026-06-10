@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Tools Directory</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1><i class="ti ti-robot"></i> AI Tools Directory</h1>
+      <p>Popular AI tools ek jagah — khojo, compare karo, rate karo</p>
+    </div>
+
+    <div class="search-wrap">
+      <i class="ti ti-search"></i>
+      <input type="text" id="search" placeholder="Tool dhundho..." oninput="render()" />
+    </div>
+
+    <div class="filters">
+      <button class="filter-btn active" onclick="setFilter('all', this)">Sab</button>
+      <button class="filter-btn" onclick="setFilter('chatbot', this)">Chatbot</button>
+      <button class="filter-btn" onclick="setFilter('image', this)">Image</button>
+      <button class="filter-btn" onclick="setFilter('code', this)">Code</button>
+      <button class="filter-btn" onclick="setFilter('research', this)">Research</button>
+      <button class="filter-btn" onclick="setFilter('video', this)">Video</button>
+      <button class="filter-btn" onclick="setFilter('audio', this)">Audio</button>
+      <button class="filter-btn" onclick="setFilter('writing', this)">Writing</button>
+    </div>
+
+    <div class="count" id="count"></div>
+    <div class="grid" id="grid"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
